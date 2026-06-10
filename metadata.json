@@ -1,0 +1,6 @@
+{
+  "name": "Premium Gadget Shop",
+  "description": "A modern and premium single-shop gadgets and home items website with frictionless checkout and integrated dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
